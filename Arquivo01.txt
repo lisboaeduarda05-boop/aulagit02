@@ -1,0 +1,2 @@
+conteúdo do arquivo01
+nova linha de texto
